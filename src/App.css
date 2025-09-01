@@ -1,38 +1,21 @@
-.App {
-  text-align: center;
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+body {
+  font-family: "Helvetica";
+  background: rgb(15, 15, 15);
+  /* background: url("./img/games-background.jpg") no-repeat center center fixed; */
+  background-size: cover;
+  background: 
+        /* Camada escura sobre a imagem */ linear-gradient(
+      rgba(0, 0, 0, 0.9),
+      /* Cor preta com opacidade de 50% */ rgba(0, 0, 0, 0.9)
+    ),
+    url("./assets/games-background.jpg"); /* Imagem de fundo */
+  background-size: cover; /* Garante que a imagem cubra toda a tela */
+  background-position: center center; /* Centraliza a imagem */
+  background-attachment: fixed; /* A imagem não se move ao rolar */
 }
